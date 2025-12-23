@@ -1,0 +1,19 @@
+# Real-Time Cryptocurrency Market Analysis
+
+## Overview
+This project fetches real-time cryptocurrency market data using the CoinGecko API,
+analyzes top gainers and losers, and stores the results in CSV format for tracking
+and analysis.
+
+## Features
+- Fetches real-time crypto prices
+- Analyzes top 10 gainers and losers
+- Stores timestamped CSV data
+- Uses Pandas for data analysis
+- Designed for daily scheduled execution
+
+## Technologies Used
+- Python
+- Pandas
+- Requests
+- CoinGecko API
